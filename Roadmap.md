@@ -1,0 +1,12 @@
+## The Roadmap
+
+***
+### Features for v0.1.0
+- Timer for scan db data
+* a common timer framework
+* scan specified table data with all columns
+- Cache scan data to redis
+* scan data with once
+* use HMSet
+* use expired time
+
