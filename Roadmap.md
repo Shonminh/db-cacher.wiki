@@ -9,4 +9,4 @@ In order to reach more features, we make a roadmap to implement following featur
   * scan data with once
   * use HMSet
   * use expired time
-
+* Add travis-ci to control quality of project code
